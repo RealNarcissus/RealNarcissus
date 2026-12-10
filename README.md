@@ -21,4 +21,4 @@ macOS VMs. Next: an order-book engine in C++ with latency benchmarks.
 
 ### `03` Environment
 
-`Arch Linux` · `C++20` · `Go` · `Rust` · `Python / PyTorch`<br>[anishmishra.qdev@gmail.com](mailto:anishmishra.qdev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anish-m-349a783b2/)
+`Arch Linux` · `C++20` · `Go` · `Rust` · `Python / PyTorch`<br>[anishmishra.qdev@gmail.com](mailto:anishmishra.qdev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anish-mishra-qdev/)
